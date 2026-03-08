@@ -1,0 +1,21 @@
+{
+  "short_name": "DevScope",
+  "name": "DevScope PWA Lab",
+  "icons": [
+    {
+      "src": "icon-192x192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "icon-512x512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0F172A",
+  "background_color": "#0F172A",
+  "description": "Progressive Web App Developer Debug Lab"
+}
